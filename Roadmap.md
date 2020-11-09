@@ -11,6 +11,7 @@ Front:
 - multi environment
 - multi langage
 - multi navigator
+- mock de back
 - build/test avec github.
 - deploy avec github.
 - intercepteur pour page d'erreur.
