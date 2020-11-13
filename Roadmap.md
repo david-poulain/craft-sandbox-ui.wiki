@@ -1,17 +1,20 @@
 Front:
-- creation du repo.
-- creation d'une application angular.
-- creation d'une page avec ajout utilisateur.
+- ~~creation du repo.~~
+- ~~creation d'une application angular.~~
+- ~~creation d'une page avec ajout utilisateur.~~
 - creation d'une page avec supression utilisateur.
 - creation d'une page material avec list.
 - limitation de l'accès au page.
-- test component
-- test service
+- ~~test component~~
+- ~~test service~~
+- ~~test routing~~
 - test pipe
 - multi environment
 - multi langage
 - multi navigator
 - mock de back
+- ~~test avec jest~~
+- ~~test avec ts-mockito~~
 - build/test avec github.
 - deploy avec github.
 - intercepteur pour page d'erreur.
